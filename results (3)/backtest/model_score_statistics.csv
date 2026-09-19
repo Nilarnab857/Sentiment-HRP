@@ -1,0 +1,4 @@
+Model,Mean,Std,Min,Max,% Positive,% Negative
+FinBERT (ProsusAI),0.0481,0.2074,-0.9657,0.9346,62.71%,37.29%
+FinBERT-tone,0.1185,0.2503,-1.0000,1.0000,74.23%,25.77%
+Twitter-RoBERTa,0.0839,0.1655,-0.9263,0.8731,73.89%,26.11%

@@ -1,0 +1,2 @@
+Bootstrap Sharpe Ratio Test (HRP-Sent vs HRP)
+p-value: 0.6015

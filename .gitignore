@@ -1,0 +1,18 @@
+# API keys
+.env
+
+# Cached data (reproducible via notebooks)
+data/news/
+data/prices/
+
+# Model outputs (reproducible via notebooks)
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
